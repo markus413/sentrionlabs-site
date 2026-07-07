@@ -36,7 +36,7 @@ export default function RootLayout({
         <script
           defer
           src="/o/o.js"
-          data-website-id="f0eb201a-ca6f-49f4-89c8-2eeebeba95b0"
+          data-website-id="60a5ebeb-e10b-4919-bea0-1e35752173bf"
           data-host-url="/o"
         />
         {children}
