@@ -1,7 +1,7 @@
 // / — sentrionlabs.io home (v1.2). Promoted from /preview/ at launch.
-// Quieter, company-page voice. Two offerings up front: Sentinel OC
-// (private beta) and Apogee (free public explorer). Founder bio + PGP
-// stay hidden until the copy/keys are ready.
+// Quieter, company-page voice. Apogee (free public explorer) is the
+// featured product; Sentinel OC (private beta) is linked from the hero only.
+// Founder bio + PGP stay hidden until the copy/keys are ready.
 
 import Globe from "../components/Globe";
 
@@ -59,13 +59,13 @@ export default function Home() {
           <div className="text-xs tracking-[0.4em] text-sky-400 mb-3 font-bold">
             WHAT WE BUILD
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 gap-6">
             {/* Apogee */}
-            <div className="card-accent border border-white/[0.08] rounded bg-white/[0.02] flex flex-col overflow-hidden">
+            <div className="card-accent border border-white/[0.08] rounded bg-white/[0.02] flex flex-col md:flex-row overflow-hidden">
               <img
                 src="/apogee-earth.jpg"
                 alt="Apogee — Earth and satellites explorer"
-                className="w-full h-44 object-cover border-b border-white/[0.06]"
+                className="w-full h-44 md:w-1/2 md:h-auto object-cover border-b md:border-b-0 md:border-r border-white/[0.06]"
               />
               <div className="p-8 flex flex-col flex-1">
                 <div className="flex items-center gap-3 mb-3 flex-wrap">
@@ -90,39 +90,6 @@ export default function Home() {
                   className="inline-block text-sm tracking-widest font-bold text-sky-400 hover:text-sky-300 transition-colors"
                 >
                   [ → Launch Apogee ]
-                </a>
-              </div>
-            </div>
-
-            {/* Sentinel OC */}
-            <div className="card-accent border border-white/[0.08] rounded bg-white/[0.02] flex flex-col overflow-hidden">
-              <img
-                src="/product-investigation.jpg"
-                alt="Sentinel OC investigation workspace"
-                className="w-full h-44 object-cover border-b border-white/[0.06]"
-              />
-              <div className="p-8 flex flex-col flex-1">
-                <div className="flex items-center gap-3 mb-3 flex-wrap">
-                  <h2 className="text-2xl font-bold text-white tracking-tight">
-                    Sentinel OC
-                  </h2>
-                  <span className="text-[10px] tracking-[0.2em] font-bold text-amber-300 border border-amber-500/40 rounded px-2 py-0.5">
-                    PRIVATE BETA
-                  </span>
-                </div>
-                <p className="text-slate-300 font-sans leading-relaxed mb-6 flex-1">
-                  An OSINT investigation workspace for journalists, analysts,
-                  and researchers. Track entities, run transforms, and build
-                  cases that hold up — then export defensible reports. Security
-                  is the foundation, not a feature.
-                </p>
-                <a
-                  href="https://sentineloc.io/beta/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-block text-sm tracking-widest font-bold text-sky-400 hover:text-sky-300 transition-colors"
-                >
-                  [ → Learn More ]
                 </a>
               </div>
             </div>
