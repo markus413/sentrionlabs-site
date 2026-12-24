@@ -1,6 +1,6 @@
 // / — sentrionlabs.io home (v1.2). Promoted from /preview/ at launch.
 // Quieter, company-page voice. Apogee (free public explorer) is the
-// featured product; Sentinel OC (private beta) is linked from the hero only.
+// featured product.
 // Founder bio + PGP stay hidden until the copy/keys are ready.
 
 import Globe from "../components/Globe";
@@ -40,14 +40,6 @@ export default function Home() {
               className="px-5 py-2.5 text-xs tracking-widest font-bold rounded bg-sky-400 text-[#06090f] hover:bg-sky-300 transition-colors"
             >
               → LAUNCH APOGEE
-            </a>
-            <a
-              href="https://sentineloc.io/beta/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-5 py-2.5 text-xs tracking-widest font-bold rounded border border-white/15 text-slate-200 hover:bg-white/5 hover:border-sky-400/40 transition-colors"
-            >
-              → SENTINEL OC · PRIVATE BETA
             </a>
           </div>
         </div>
